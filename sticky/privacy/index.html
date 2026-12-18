@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sticky 隐私政策</title><meta name="description" content="Sticky 桌面便签的隐私政策，了解本地数据、Google Drive 授权与同步。">
+<link rel="canonical" href="https://zhangshiqi.github.io/sticky/privacy/">
+<meta name="theme-color" content="#fbfbf6"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/site.css">
+</head><body class="product">
+<header class="wrap">
+<a href="/sticky/" class="brand"><img src="/assets/icon.png" alt="" width="36" height="36">Sticky</a>
+<nav aria-label="主导航"><a class="wide" href="/sticky/#features">功能</a><a href="/sticky/#sync">云同步</a><a class="wide" href="/sticky/#help">常见问题</a><a class="small" href="https://github.com/ZhangShiQi/z_sticky_releases/releases/latest/download/z_sticky.exe">下载</a></nav>
+</header>
+<main><article class="wrap copy"><a class="eyebrow" href="/sticky/">返回 Sticky 官网</a><h1>Sticky 隐私政策</h1><p class="stamp">更新于 2026 年 12 月 18 日</p><aside>Sticky 由 ZhangShiQi 开发。本地使用无需账号，云同步由你选择开启。使用 Google Drive 时，桌面客户端直接连接 Google，不经开发者的同步服务器中转。</aside>
+<h2>本地数据与设备保护</h2>
+<p>便签正文、附件、图片、画板、目录、标签和偏好设置保存在你的设备上。工作空间加密默认关闭，可在「设置 → 安全」中开启。启用后请单独保存恢复密钥。导出的文件、剪贴板和其他应用创建的副本不受工作空间加密保护。</p>
+<h2>Google Drive 的访问与用途</h2>
+<p>仅在你主动连接 Google Drive 时，Sticky 才会通过系统浏览器发起 Google OAuth 授权。Google 处理登录，Sticky 不接收你的 Google 密码。应用使用授权码换取访问和续期令牌，以便在获得许可后持续同步，并读取 Google Drive 的用户权限标识（permissionId）以区分账号和同步目标。</p>
+<p>申请的权限为 <code>drive.appdata</code>，用于查看、创建、更新和删除本应用隐藏目录中的数据。Sticky 不会请求访问其他 Drive 文件。测试连接查询账号和目录元数据，不上传便签。启用同步后，客户端会传输并合并便签、目录、标签、附件、历史版本、同步索引和相关的安全配置，用于跨设备同步、恢复和冲突处理。</p>
+<h2>传输、存储与分享</h2>
+<p>Google Drive 连接使用 HTTPS。Windows 版在保存同步连接时，用当前 Windows 用户的系统保护机制保存本机授权凭据。云端内容沿用工作空间的加密选择，未开启加密时会以未加密形式存储。Google 作为你选择的存储提供商处理这些数据，适用其<a href="https://policies.google.com/privacy">隐私政策</a>。</p>
+<p>Sticky 仅为你选择的同步、恢复和迁移功能使用 Google 用户数据。切换服务并确认迁移会将数据复制到你指定的目标。开发者不会出售这些数据，不将其用于广告、用户画像或训练通用 AI 模型，也不提供人工查阅便签的后台。由你主动启用的外部工具（如本地 MCP 客户端）可能按你的授权读取本地内容，请同时检查这些工具的隐私设置。</p>
+<p>Sticky 对从 Google API 获取的信息的使用和转移遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括其中的有限使用要求（Limited Use）。</p>
+<h2 id="delete">数据保留与删除</h2>
+<p>本地数据保留在你的工作空间中。删除便签后可在回收站中处理。云端历史默认保留上一版，可在云同步设置中调整。同步删除后，旧版本、备用分卷和附件可能仍有副本。断开或迁移连接不会自动删除原网盘的数据。</p>
+<ul><li>停止同步时，请先在各台设备的「设置 → 云同步」中断开连接。断开会移除该工作空间保存的本机连接凭据。</li>
+<li>前往 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接</a>，找到你授权的应用并移除访问权限。撤销授权不会删除本地便签。</li>
+<li>要删除 Google Drive 中的全部 Sticky 同步数据，先备份所需内容并停止所有设备的同步。在网页版 Google Drive 的「设置 → 管理应用」中找到对应应用，选择删除隐藏的应用数据。此操作会影响该账号下该应用的所有同步副本和历史。</li>
+<li>要移除本机工作空间，请先导出需保留的内容，完全退出 Sticky，再单独处理本机数据目录和自行创建的备份。其他网盘中的副本需要在相应服务中另行处理。</li></ul>
+<h2>网站、更新与反馈</h2>
+<p>本网站使用 GitHub Pages 托管，不设置分析脚本。访问站点、检查版本或下载更新时，GitHub 可能接收 IP 地址、请求时间等网络信息，详见 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。可在软件设置中将更新方式改为手动。</p>
+<p>本政策的更新会在此页公布。如有隐私问题，可通过下方的 GitHub Issues 联系开发者。反馈内容公开可见，请只描述问题类型，不要提交个人数据、令牌、主密码或便签内容。</p></article></main>
+<footer><div class="wrap"><span>© 2026 <a href="/">ZhangShiQi</a></span>
+<nav aria-label="页脚"><a href="/sticky/">Sticky</a><a href="/sticky/privacy/">隐私政策</a><a href="/sticky/terms/">用户协议</a><a href="https://github.com/ZhangShiQi/zhangshiqi.github.io/issues">问题反馈 ↗</a></nav></div></footer>
+</body></html>
