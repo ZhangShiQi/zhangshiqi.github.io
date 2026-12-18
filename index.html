@@ -1,21 +1,28 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<meta charset="utf-8">
 <meta name="google-site-verification" content="kgimbt6l6rCoTx2gKw4rVaNd5Y8rMR50eZMaLpYUCj8" />
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZhangShiQi · 桌面工具</title><meta name="description" content="ZhangShiQi 的软件主页，认识 Sticky 桌面便签，下载 Windows 正式版。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sticky · 跨平台桌面便签、画板与云同步</title><meta name="description" content="Sticky 是一款独立开发的跨平台桌面便签。无需注册，笔记默认保存在本机。你可以同步到自己的网盘，也可以随时导出带走。">
 <link rel="canonical" href="https://zhangshiqi.github.io/">
 <meta name="theme-color" content="#fbfbf6"><meta name="referrer" content="no-referrer">
 <link rel="icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/site.css">
-</head><body class="home">
+<link rel="stylesheet" href="/sticky/demo.css">
+<script defer src="/sticky/demo.js"></script>
+</head><body class="product">
 <header class="wrap">
-<a href="/" class="brand">ZhangShiQi</a>
-<nav aria-label="主导航"><a href="/sticky/">Sticky</a><a class="small" href="https://github.com/ZhangShiQi">GitHub ↗</a></nav>
+<a href="/" class="brand"><img src="/assets/icon.png" alt="" width="36" height="36">Sticky</a>
+<nav aria-label="主导航">
+  <a class="wide" href="#features">功能介绍</a><a href="#examples">使用场景</a>
+  <a class="wide" href="#sync">数据与同步</a><a class="wide" href="#updates">更新日志</a>
+  <a class="small" href="#download">下载</a>
+</nav>
 </header>
-<main><section class="hero wrap"><div><p class="eyebrow">ZhangShiQi 的桌面工具</p>
-<h1>Sticky<span style="color:#dfa225">.</span><br>把想法<em>贴在桌面</em></h1>
-<p class="lead">随手记一句话，把待办贴在眼前。等想法长大了，再到工作台里慢慢整理。</p>
-<div class="links"><a class="btn" href="/sticky/">认识 Sticky　→</a><a href="https://github.com/ZhangShiQi/z_sticky_releases/releases/latest">查看更新 ↗</a></div>
-</div><figure class="desk" aria-label="可勾选的桌面便签示例，内容不会保存">
+<main><section class="hero wrap"><div><p class="eyebrow">Sticky　/　跨平台桌面便签</p>
+<h1>随手记下，<br>贴在<em>眼前。</em></h1>
+<p class="lead">把待办贴在桌面，把灵感收进工作台。<br><a href="#sync" style="font-weight:650;text-decoration-color:#efc63f">你的笔记，你做主。</a>只存本机，或同步到自己的网盘。</p>
+<div class="links"><a class="btn" href="#download"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载 Sticky</a><a href="#updates">查看更新 ↓</a></div>
+<p class="meta">无需注册　·　离线可用　·　按需同步</p></div><figure id="desktop" class="desk" aria-label="桌面便签示例，可勾选清单、拖动标题和切换颜色">
 <svg class="spark" viewBox="0 0 82 68" aria-hidden="true"><path d="M33 12v28m-14-14h28M9 44l9 9m0-9-9 9M63 5l4 11 10 2-10 4-4 11-3-11-10-4 10-2Z" fill="#ffd260" stroke="#de9c28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <div class="photo" aria-hidden="true"><i class="tape"></i>
 <svg viewBox="0 0 300 230" xmlns="http://www.w3.org/2000/svg">
@@ -35,7 +42,191 @@
 <label><input type="checkbox" checked><span>选一块草地</span></label>
 <label><input type="checkbox" checked><span>冰两瓶柠檬茶</span></label>
 <label><input type="checkbox"><span>带上相机和胶卷</span></label>
-<label><input type="checkbox"><span>给小狗装点水</span></label></div></figure></section></main>
-<footer><div class="wrap"><span>© 2026 <a href="/">ZhangShiQi</a></span>
-<nav aria-label="页脚"><a href="/sticky/">Sticky</a><a href="/sticky/privacy/">隐私政策</a><a href="/sticky/terms/">用户协议</a><a href="https://github.com/ZhangShiQi/zhangshiqi.github.io/issues">问题反馈 ↗</a></nav></div></footer>
+<label><input type="checkbox"><span>给小狗装点水</span></label></div></figure></section>
+<section class="wrap gallery" id="gallery" aria-label="Sticky 实机截图" aria-roledescription="轮播">
+  <div class="gallery-stage">
+    <button type="button" class="gallery-open" aria-label="放大当前截图" disabled>
+      <span class="capture"><img src="/assets/screens/workspace.png" alt="工作台左侧是目录和标签，中间是便签列表，右侧打开了周末野餐的行程和清单"></span>
+      <span class="capture windows" hidden>
+        <img src="/assets/screens/todo.png" alt="黄色便签上的三件待办">
+        <img src="/assets/screens/postcard.png" alt="蓝色便签上的湖边插画">
+        <img src="/assets/screens/idea.png" alt="粉色便签上的故事灵感">
+      </span>
+      <span class="capture" hidden><img src="/assets/screens/study.png" alt="专注模式下的摄影笔记，插画在右侧，正文沿左侧排布，下方是引用和练习清单"></span>
+      <span class="capture" hidden><img src="/assets/screens/board.png" alt="正在画板中编辑小岛邮局的游戏关卡流程图，右侧展开了图形和连线工具"></span>
+      <span class="capture" hidden><img src="/assets/screens/night.png" alt="深色工作台里的夏日特饮配方表和试喝会准备清单"></span>
+      <svg class="gallery-zoom" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
+    </button>
+  </div>
+  <div class="gallery-info">
+    <p class="eyebrow"><span class="gallery-name">实机截图</span> <span class="gallery-count"></span></p>
+    <div class="gallery-copy" aria-live="off" aria-atomic="true">
+      <div data-label="工作台">
+        <h2>周末去哪儿？<br>翻开这张便签。</h2>
+        <p>把路线、碰头时间和出门清单记在一起。下次想找，点一下「周末」标签，相关便签就都出来了。</p>
+      </div>
+      <div data-label="桌面便签" hidden>
+        <h2>今天要做的事，<br>贴在眼前。</h2>
+        <p>黄色记待办，蓝色放风景，粉色留给突然冒出来的点子。每张便签都能单独拖动，还能置顶。</p>
+      </div>
+      <div data-label="图文排版" hidden>
+        <h2>一边看图，<br>一边写心得。</h2>
+        <p>把示例图拖到段落旁，文字就会绕着图片排。想专心写完这篇摄影笔记，收起目录和列表就好。</p>
+      </div>
+      <div data-label="矢量画板" hidden>
+        <h2>说不清的流程，<br>画给自己看。</h2>
+        <p>灯塔没亮，下一步去哪儿？在便签里画出分支，用箭头连起来。想改剧情，右键点「编辑」就能接着画。</p>
+      </div>
+      <div data-label="深色表格" hidden>
+        <h2>三杯特饮，<br>一张表就够了。</h2>
+        <p>把茶底、配料和甜度排成表格，下面接着列待办。晚上调配方，切到深色模式，整张工作台一起变暗。</p>
+      </div>
+    </div>
+    <div class="gallery-controls" hidden>
+      <button type="button" aria-label="上一张" data-step="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+      <button type="button" aria-label="下一张" data-step="1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="gallery-strip" role="group" aria-label="选择截图" hidden></div>
+  <dialog class="gallery-viewer" aria-label="查看大图">
+    <div class="viewer-bar">
+      <strong></strong>
+      <button type="button" aria-label="关闭大图" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    </div>
+    <div class="viewer-image"></div>
+  </dialog>
+</section>
+
+<section class="band" id="features"><div class="wrap">
+<h2>从一张便签到一本笔记</h2>
+<div class="grid"><article><span class="symbol"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="5"/><path d="m10 16 4 4 8-9"/></svg></span><h3>桌面待办</h3><p>拖到顺手的位置，给不同的便签换种颜色。勾掉已完成的事，回到工作台还能看到剩下的待办。</p></article>
+<article><span class="symbol"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 23 17-18q5-3 6 4L11 27l-7 1zM19 8l6 5M5 23l6 4"/></svg></span><h3>图文和画板</h3><p>把照片放在段落旁，文字自动绕着图片排。还可以在便签里画流程图、给图片做标注，随时回来接着改。</p></article>
+<article><span class="symbol"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h26v16H3zm1 0V6h9l4 4m-5 8h8m-4-4v8"/></svg></span><h3>一处整理</h3><p>把不同主题的便签收进多级目录，按标签查找，或用快捷键搜索。收藏常用的笔记，下次打开更快。</p></article></div></div></section>
+<section id="examples" class="wrap about examples" aria-labelledby="use-title">
+  <div>
+    <p class="eyebrow">使用场景</p>
+    <h2 id="use-title">你会用它记什么？</h2>
+    <div class="choices" aria-label="选择便签示例" role="group" hidden>
+      <button type="button" aria-controls="picnic" aria-pressed="true">日常计划</button>
+      <button type="button" aria-controls="meeting" aria-pressed="false">会议记录</button>
+      <button type="button" aria-controls="study" aria-pressed="false">学习笔记</button>
+      <button type="button" aria-controls="game" aria-pressed="false">游戏设计</button>
+    </div>
+    <div class="captions">
+      <p data-for="picnic">在工作台里列好清单，贴到桌面上。出门前勾掉最后一项，工作台里的进度也跟着更新。</p>
+      <p data-for="meeting">开会时先记下结论，再用表格列出谁来做、什么时候交。下次开会，打开这张便签就能接着聊。</p>
+      <p data-for="study">把示意图放在重点旁边，让文字沿着图边排开。遇到难懂的地方，直接在图上圈出来，复习时一眼就能找到。</p>
+      <p data-for="game">在便签里打开矢量画板，画出玩家从接任务到领奖的路线。移动节点时，连线会跟着走。画板保存后还能接着改。</p>
+    </div>
+  </div>
+  <div class="samples" aria-live="polite">
+    <article class="sheet" id="picnic">
+      <small>生活　/　周末计划</small>
+      <h3>周末去野餐</h3>
+      <p>早上 8 点在湖边见。树荫下的草地离水近，记得带上防潮垫。</p>
+      <div class="packing">野餐清单　·　柠檬茶、相机、胶卷和小狗的水壶</div>
+      <div class="sheet-end" hidden><span>勾选后，<a href="#desktop">查看桌面便签 ↑</a></span><output></output></div>
+    </article>
+    <article class="sheet" id="meeting">
+      <small>工作　/　新品讨论</small>
+      <h3>周五试做一杯夏日特饮</h3>
+      <p>先试柠檬薄荷和白桃乌龙两款。每款做两种甜度，试喝后再定配方。</p>
+      <table><thead><tr><th>事项</th><th>负责人</th><th>时间</th></tr></thead>
+      <tbody><tr><td>订水果和茶叶</td><td>小林</td><td>周三</td></tr>
+      <tr><td>试做两款茶底</td><td>阿禾</td><td>周四</td></tr>
+      <tr><td>盲测，选出配方</td><td>全组</td><td>周五</td></tr></tbody></table>
+    </article>
+    <article class="sheet" id="study">
+      <small>学习　/　摄影课</small>
+      <h3>拍风景，地平线放在哪儿？</h3>
+      <div class="lesson" data-layout="right">
+        <div class="diagram" aria-hidden="true"></div>
+        <p>把画面横竖各分成三份。想拍天上的云，就让地平线落在下面那条线上。想拍湖里的倒影，就给水面多留一点位置。</p>
+        <p><mark>周末练习</mark>　站在湖边，试着把同一个场景拍两遍，看看哪一张更有意思。</p>
+      </div>
+      <div class="align" role="group" aria-label="调整示意图位置" hidden>
+        <span>图文排版</span>
+        <button type="button" data-pos="left" aria-pressed="false">图在左</button>
+        <button type="button" data-pos="right" aria-pressed="true">图在右</button>
+        <button type="button" data-pos="row" aria-pressed="false">并排</button>
+      </div>
+    </article>
+    <article class="sheet" id="game">
+      <small>创作　/　小岛邮局</small>
+      <h3>第一关 · 送出第一封信</h3>
+      <p>让玩家跟着第一封信，认识码头、灯塔和岛上的第一位朋友。</p>
+      <div class="flow" aria-label="第一关任务流程">
+        <span>码头取信</span><i aria-hidden="true"></i><span>找到灯塔</span><i aria-hidden="true"></i><span>送信领邮票</span>
+      </div>
+      <div class="sheet-end"><span>集齐三枚邮票，解锁下一座岛。</span><button type="button" class="again" hidden>重播 ↻</button></div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="more"><div class="wrap">
+  <h2>把散落的资料连起来</h2>
+  <div class="grid">
+    <article>
+      <span class="symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="20" rx="4"/><path d="M13 11v10l8-5z"/></svg></span>
+      <h3>边看边记</h3>
+      <p>把课程视频和录音放进便签，在原地播放。两张参考图可以并排对照，重要的地方随手画个箭头。</p>
+    </article>
+    <article>
+      <span class="symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="3" width="10" height="7" rx="2"/><rect x="3" y="22" width="10" height="7" rx="2"/><rect x="19" y="22" width="10" height="7" rx="2"/><path d="M16 10v6m-8 6v-6h16v6"/></svg></span>
+      <h3>从一条思路找到另一条</h3>
+      <p>把相关便签连成思维导图。从游戏大纲点进角色设定，再跳到技能表，想法之间的联系一目了然。</p>
+    </article>
+    <article>
+      <span class="symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="20" height="23" rx="3"/><path d="M9 10h10M9 15h5"/><circle cx="21" cy="21" r="6" fill="#cbdff5"/><path d="m26 26 4 4"/></svg></span>
+      <h3>从附件找回原文</h3>
+      <p>只记得一张图，忘了放在哪篇笔记里？在资源浏览器里找到它，就能跳回用过这张图的段落。</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="about wrap" id="sync" aria-labelledby="ownership-title">
+  <div>
+    <p class="eyebrow">独立开发者的几句心里话</p>
+    <h2 id="ownership-title">我就想找个<br><em>顺手的</em>笔记软件。</h2>
+    <p>随手记两句，能贴在桌面上。写多了，能归个类。换台电脑，还能接着写。</p>
+    <p>最让我纳闷的是，明明是我写的笔记，想存到自己的网盘里，怎么还得看软件的脸色？</p>
+    <p>挑来挑去，愣是没找到一款自己用着满意的。得，干脆自己搓一个吧。于是就有了 Sticky。</p>
+  </div>
+  <div class="benefits">
+    <h3>只在本机用？当然可以。</h3>
+    <p>不用注册，打开就能写。便签、图片和附件默认保存在本机，没网也能用，还可以给整个工作空间加密。</p>
+    <h3>想换台电脑接着写？用自己的网盘。</h3>
+    <p>云同步默认关闭。开启后，Sticky 直接连接你选的 OneDrive、坚果云、Google Drive 或 WebDAV 服务，也可以用自己的同步文件夹。</p>
+    <p><strong>同步不经过我的服务器。我不收集你的登录信息，也不保存你的笔记和附件。</strong></p>
+    <h3>哪天想换个工具？笔记也能跟你走。</h3>
+    <p>把便签导出成 Markdown、PDF 或离线网页。就算电脑上没装 Sticky，照样能打开看。</p>
+  </div>
+</section>
+
+<section class="band" id="help"><div class="wrap">
+  <h2>还有这些顺手的小功能</h2>
+  <details><summary>临时有个想法，按一下快捷键就记下来</summary><p>给新建便签设一个全局快捷键。灵感来了，随时开一张便签，写完就回到手头的事。</p></details>
+  <details><summary>写长文时，把目录和列表收起来</summary><p>切到专注模式，让正文占满工作台。晚上写作时，还可以切换到深色外观。</p></details>
+  <details><summary>刚改完，又觉得上一版更好</summary><p>打开云端历史，先看看之前写了什么。可以恢复旧版，也可以另存一份，两版对照着改。</p></details>
+  <details><summary>离开座位，随手给便签上锁</summary><p>开启工作空间加密后，一键就能锁定工作台和所有桌面便签。</p></details>
+  <details><summary>把旧笔记带进来，把完成的作品带出去</summary><p>导入旧版 Sticky 或 Markdown 笔记，继续编辑。画好的流程图可以单独导出为 SVG、PNG 或 JPG，直接放进文档或演示稿。</p></details>
+  <details><summary>让 AI 帮你整理指定目录里的笔记</summary><p>通过 MCP 连接本机的 AI 助手，选好它可以访问的目录。比如，只让它阅读本周的会议记录，帮你列出还没跟进的事项。</p></details>
+</div></section>
+<section class="wrap about" id="updates" aria-labelledby="updates-title">
+  <div>
+    <h2 id="updates-title">更新日志</h2>
+    <a href="https://github.com/ZhangShiQi/z_sticky_releases/releases">查看全部版本 ↗</a>
+  </div>
+  <div class="benefits">
+    <h3><a href="https://github.com/ZhangShiQi/z_sticky_releases/releases/tag/v0.18.0">0.18.0 · 多种云同步方式 ↗</a></h3>
+    <p>用 Microsoft 账号登录 OneDrive，或选择自己的同步文件夹。换网盘时，便签、附件和历史版本可以一起迁移。</p>
+    <h3><a href="https://github.com/ZhangShiQi/z_sticky_releases/releases/tag/v0.17.0">0.17.0 · 画板与便签关联 ↗</a></h3>
+    <p>给图片加上标注，把便签连成思维导图。点击图上的节点，就能回到对应的笔记。</p>
+  </div>
+</section>
+<section class="wrap finish" id="download" aria-label="下载 Sticky"><h2>今天，先记一件小事。</h2><div class="links"><a class="btn" href="https://github.com/ZhangShiQi/z_sticky_releases/releases/latest/download/z_sticky.exe"><svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path d="M0 3 8 2v7H0zm9.5-1.2L20 .3V9H9.5zM0 10.5h8V18l-8-1zm9.5 0H20v9.2L9.5 18z"/></svg>下载 Windows 版</a><span class="platform">macOS 版暂未公开发布</span></div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 <a href="/">Sticky</a></span>
+<nav aria-label="页脚"><a href="#features">产品功能</a><a href="/sticky/privacy/">隐私政策</a><a href="/sticky/terms/">用户协议</a><a href="https://github.com/ZhangShiQi/zhangshiqi.github.io/issues">问题反馈 ↗</a></nav></div></footer>
 </body></html>
